@@ -1,0 +1,18 @@
+{
+  "_comment": "Where ArchaicLib downloads the original files of this port from. Edit freely; set locked=true to keep your edits when the mod updates. Files go to archaic_originals/ and are checked by sha256.",
+  "port": "angrycreatures_mod",
+  "version": 3,
+  "locked": false,
+  "files": [
+    {
+      "file": "AngryCreatures1.6.0V.zip",
+      "name": "AngryCreatures1.6.0V.zip (Angry Creatures 1.6.0 for 1.5.2)",
+      "sha256": "a38c12818d07f48d8774eba8c8121825719687cced69785e47d4259d5d28de7a",
+      "size": 210850,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/angry-creatures/files/713073",
+      "mirrors": [
+        "https://mediafilez.forgecdn.net/files/713/73/AngryCreatures1.6.0V.zip"
+      ]
+    }
+  ]
+}

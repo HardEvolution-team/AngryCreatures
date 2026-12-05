@@ -1,0 +1,4 @@
+{
+  "parent": "block/cube_all",
+  "textures": { "all": "angrycreatures_mod:blocks/purple_glowstone" }
+}

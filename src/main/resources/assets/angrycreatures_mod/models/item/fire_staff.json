@@ -1,0 +1,4 @@
+{
+  "parent": "item/handheld",
+  "textures": { "layer0": "angrycreatures_mod:items/fire_staff" }
+}

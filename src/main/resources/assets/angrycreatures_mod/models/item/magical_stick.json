@@ -1,0 +1,4 @@
+{
+  "parent": "item/generated",
+  "textures": { "layer0": "angrycreatures_mod:items/magical_stick" }
+}
